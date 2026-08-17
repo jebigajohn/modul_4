@@ -1,4 +1,3 @@
-import { data } from 'react-router'
 import type { IProduct } from '../interfaces/IProduct'
 import supabase from '../utils/supabase'
 import type { ICart } from '../interfaces/ICart'

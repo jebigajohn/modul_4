@@ -1,5 +1,5 @@
 import React, { useContext, useEffect, useState } from 'react'
-import { data, Link } from 'react-router'
+import { Link } from 'react-router'
 import { mainContext } from '../../context/MainProvider'
 import type { IUser } from '../../interfaces/IUser'
 import supabase from '../../utils/supabase'
